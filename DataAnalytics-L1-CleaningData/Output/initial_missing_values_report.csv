@@ -1,0 +1,22 @@
+Column,Missing Values,Missing Percentage
+customer_satisfaction,378,8.77
+discount_pct,167,3.87
+age,160,3.71
+quantity,140,3.25
+days_to_ship,130,3.02
+customer_name,30,0.7
+customer_id,30,0.7
+order_date,30,0.7
+order_id,30,0.7
+product_category,30,0.7
+city,30,0.7
+gender,30,0.7
+region,30,0.7
+unit_price,30,0.7
+product_name,30,0.7
+sales_amount,30,0.7
+profit,30,0.7
+payment_method,30,0.7
+shipping_cost,30,0.7
+return_flag,30,0.7
+order_status,30,0.7

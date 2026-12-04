@@ -1,0 +1,10 @@
+Column,Lower Limit,Upper Limit,Outlier Count
+age,9.5,61.5,39
+quantity,-4.5,15.5,8
+unit_price,-17565.76,31095.88,429
+discount_pct,-0.2,0.6,0
+sales_amount,-69700.6,122782.44,541
+profit,-13927.05,25152.55,504
+shipping_cost,13.78,112.54,16
+customer_satisfaction,-1.0,7.0,0
+days_to_ship,-4.5,15.5,5

@@ -1,0 +1,6 @@
+Metric,Before Cleaning,After Cleaning
+Total Rows,4310.0,3933.0
+Total Columns,21.0,21.0
+Missing Values,1455.0,0.0
+Duplicate Rows,109.0,0.0
+Data Type Accuracy (%),95.24,100.0
